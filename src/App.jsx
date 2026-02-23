@@ -19,7 +19,7 @@ function App() {
       <h1>Vite + React</h1>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
-          Hola mundo soy sofi {count}
+          Hola mundo soy sofi y esye es mi primer proyecto de react{count}
         </button>
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
